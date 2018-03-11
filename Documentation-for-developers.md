@@ -65,12 +65,12 @@ $result = local_webhooks_get_record(serviceid);
 var_dump($result); // object
 ```
 
-### local_webhooks_get_list_records( $limitfrom, $limitnum ) ⇒ <code>Array</code>
+### local_webhooks_get_list_records( $limitfrom, $limitnum ) ⇒ `Array`
 
-| Param                   | Type                | Default        | Description                 |
-| ----------------------- | ------------------- | -------------- | --------------------------- |
-| <code>$limitfrom</code> | <code>Number</code> | <code>0</code> | Where to start results from |
-| <code>$limitnum</code>  | <code>Number</code> | <code>0</code> | How many results to return  |
+| Param        | Type     | Default | Description                 |
+| ------------ | -------- | ------- | --------------------------- |
+| `$limitfrom` | `Number` | `0`     | Where to start results from |
+| `$limitnum`  | `Number` | `0`     | How many results to return  |
 
 Get all records from the database.
 
