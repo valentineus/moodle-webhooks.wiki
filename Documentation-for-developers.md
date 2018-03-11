@@ -9,7 +9,7 @@
 * [local_webhooks_update_record](#local_webhooks_update_record-record---boolean)
 * [local_webhooks_delete_record](#local_webhooks_delete_record-serviceid---boolean)
 * [local_webhooks_delete_all_records](#local_webhooks_delete_all_records---boolean)
-* local_webhooks_create_backup
+* [local_webhooks_create_backup](#local_webhooks_create_backup---string)
 * local_webhooks_restore_backup
 * local_webhooks_send_request
 
@@ -186,4 +186,16 @@ require_once($CFG->dirroot . "/local/webhooks/lib.php");
 
 $result = local_webhooks_delete_all_records();
 var_dump($result); // true or false
+```
+
+### local_webhooks_create_backup( ) ⇒ `String`
+
+Create a backup.
+
+Example:
+```PHP
+require_once($CFG->dirroot . "/local/webhooks/lib.php");
+
+$result = local_webhooks_create_backup();
+var_dump($result); // string
 ```
