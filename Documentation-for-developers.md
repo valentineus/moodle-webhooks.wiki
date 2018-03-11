@@ -3,7 +3,7 @@
 * [local_webhooks_change_status](#local_webhooks_change_status-serviceid---boolean)
 * [local_webhooks_search_services_by_event](#local_webhooks_search_services_by_event-eventname-active---array)
 * [local_webhooks_get_record](#local_webhooks_get_record-serviceid---object)
-* local_webhooks_get_list_records
+* [local_webhooks_get_list_records](#local_webhooks_get_list_records-limitfrom-limitnum---array)
 * local_webhooks_get_list_events
 * local_webhooks_create_record
 * local_webhooks_update_record
@@ -63,4 +63,21 @@ require_once($CFG->dirroot . "/local/webhooks/lib.php");
 $serviceid = 1;
 $result = local_webhooks_get_record(serviceid);
 var_dump($result); // object
+```
+
+### local_webhooks_get_list_records( $limitfrom, $limitnum ) ⇒ <code>Array</code>
+
+| Param      | Type                | Default        | Description                 |
+| ---------- | ------------------- | -------------- | --------------------------- |
+| $limitfrom | <code>Number</code> | <code>0</code> | Where to start results from |
+| $limitnum  | <code>Number</code> | <code>0</code> | How many results to return  |
+
+Get all records from the database.
+
+Example:
+```PHP
+require_once($CFG->dirroot . "/local/webhooks/lib.php");
+
+$result = local_webhooks_get_list_records($limitfrom = 0, $limitnum = 0);
+var_dump($result); // array
 ```
