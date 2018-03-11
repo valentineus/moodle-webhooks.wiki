@@ -35,7 +35,7 @@ var_dump($result); // true or false
 | Param        | Type      | Default | Description              |
 | ------------ | --------- | ------- | ------------------------ |
 | `$eventname` | `String`  |         | Event name               |
-| `$active`    | `Boolean` | `false` | Filter by service status |
+| `$active`    | `Boolean` | `FALSE` | Filter by service status |
 
 Search for services that contain the specified event.
 
