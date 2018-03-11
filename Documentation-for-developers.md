@@ -8,7 +8,7 @@
 * [local_webhooks_create_record](#local_webhooks_create_record-record---boolean)
 * [local_webhooks_update_record](#local_webhooks_update_record-record---boolean)
 * [local_webhooks_delete_record](#local_webhooks_delete_record-serviceid---boolean)
-* local_webhooks_delete_all_records
+* [local_webhooks_delete_all_records](#local_webhooks_delete_all_records---boolean)
 * local_webhooks_create_backup
 * local_webhooks_restore_backup
 * local_webhooks_send_request
@@ -170,5 +170,20 @@ require_once($CFG->dirroot . "/local/webhooks/lib.php");
 
 $serviceid = 1;
 $result = local_webhooks_delete_record($serviceid);
+var_dump($result); // true or false
+```
+
+### local_webhooks_delete_all_records( ) ⇒ `Boolean`
+
+Delete all records from the database.
+
+**Attention!**
+Calling the function without warning deletes all data from the database.
+
+Example:
+```PHP
+require_once($CFG->dirroot . "/local/webhooks/lib.php");
+
+$result = local_webhooks_delete_all_records();
 var_dump($result); // true or false
 ```
