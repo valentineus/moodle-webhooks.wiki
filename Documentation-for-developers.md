@@ -202,10 +202,10 @@ var_dump($result); // string
 
 ### local_webhooks_restore_backup( $data, $deleterecords ) ⇒ `NULL`
 
-| Param            | Type      | Default | Description            |
-| ---------------- | --------- | ------- | ---------------------- |
-| `$data`          | `String`  |         | A string with a backup |
-| `$deleterecords` | `Boolean` | `FALSE` | Delete all records     |
+| Param            | Type      | Default | Description                         |
+| ---------------- | --------- | ------- | ----------------------------------- |
+| `$data`          | `String`  |         | A string with a backup              |
+| `$deleterecords` | `Boolean` | `FALSE` | *(Optional)* Delete all records     |
 
 Restore from a backup.
 
