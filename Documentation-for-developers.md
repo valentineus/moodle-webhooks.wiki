@@ -5,6 +5,7 @@
 * [local_webhooks_get_record](#local_webhooks_get_record-serviceid---object)
 * [local_webhooks_get_list_records](#local_webhooks_get_list_records-limitfrom-limitnum---array)
 * [local_webhooks_get_list_events](#local_webhooks_get_list_events---array)
+* [local_webhooks_get_total_count](#local_webhooks_get_total_count---number)
 * [local_webhooks_create_record](#local_webhooks_create_record-record---boolean)
 * [local_webhooks_update_record](#local_webhooks_update_record-record---boolean)
 * [local_webhooks_delete_record](#local_webhooks_delete_record-serviceid---boolean)
@@ -92,6 +93,18 @@ require_once($CFG->dirroot . "/local/webhooks/lib.php");
 
 $result = local_webhooks_get_list_events();
 var_dump($result); // array
+```
+
+### local_webhooks_get_total_count( ) ⇒ `Number`
+
+Get the total number of records.
+
+Example:
+```PHP
+require_once($CFG->dirroot . "/local/webhooks/lib.php");
+
+$result = local_webhooks_get_total_count();
+var_dump($result); // number
 ```
 
 ### local_webhooks_create_record( $record ) ⇒ `Boolean`
