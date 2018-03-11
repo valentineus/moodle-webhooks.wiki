@@ -10,7 +10,7 @@
 * [local_webhooks_delete_record](#local_webhooks_delete_record-serviceid---boolean)
 * [local_webhooks_delete_all_records](#local_webhooks_delete_all_records---boolean)
 * [local_webhooks_create_backup](#local_webhooks_create_backup---string)
-* local_webhooks_restore_backup
+* [local_webhooks_restore_backup](#local_webhooks_restore_backup-data-deleterecords---null)
 * local_webhooks_send_request
 
 ### local_webhooks_change_status( $serviceid ) ⇒ `Boolean`
@@ -198,4 +198,25 @@ require_once($CFG->dirroot . "/local/webhooks/lib.php");
 
 $result = local_webhooks_create_backup();
 var_dump($result); // string
+```
+
+### local_webhooks_restore_backup( $data, $deleterecords ) ⇒ `NULL`
+
+| Param            | Type      | Default | Description            |
+| ---------------- | --------- | ------- | ---------------------- |
+| `$data`          | `String`  |         | A string with a backup |
+| `$deleterecords` | `Boolean` | `FALSE` | Delete all records     |
+
+Restore from a backup.
+
+**Attention!**
+If `$deleterecords` is set to true, all current records will be deleted without warning.
+
+Example:
+```PHP
+require_once($CFG->dirroot . "/local/webhooks/lib.php");
+
+$backup = local_webhooks_create_backup();
+$result = local_webhooks_restore_backup($backup, true);
+var_dump($result); // NULL
 ```
