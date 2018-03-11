@@ -13,11 +13,11 @@
 * local_webhooks_restore_backup
 * local_webhooks_send_request
 
-### local_webhooks_change_status( $serviceid ) ⇒ <code>Boolean</code>
+### local_webhooks_change_status( $serviceid ) ⇒ `Boolean`
 
-| Param                   | Type                | Default | Description        |
-| ----------------------- | ------------------- | ------- | ------------------ |
-| <code>$serviceid</code> | <code>Number</code> |         | Service identifier |
+| Param        | Type     | Default | Description        |
+| ------------ | -------- | ------- | ------------------ |
+| `$serviceid` | `Number` |         | Service identifier |
 
 Change the status of the service.
 
