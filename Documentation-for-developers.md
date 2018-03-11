@@ -6,7 +6,7 @@
 * [local_webhooks_get_list_records](#local_webhooks_get_list_records-limitfrom-limitnum---array)
 * [local_webhooks_get_list_events](#local_webhooks_get_list_events---array)
 * [local_webhooks_create_record](#local_webhooks_create_record-record---boolean)
-* local_webhooks_update_record
+* [local_webhooks_update_record](#local_webhooks_update_record-record---boolean)
 * local_webhooks_delete_record
 * local_webhooks_delete_all_records
 * local_webhooks_create_backup
@@ -123,5 +123,35 @@ $record->events = array(
 );
 
 $result = local_webhooks_create_record($record);
+var_dump($result); // true or false
+```
+
+### local_webhooks_update_record( $record ) ⇒ `Boolean`
+
+| Param             | Type      | Default | Description                                     |
+| ----------------- | --------- | ------- | ----------------------------------------------- |
+| `$record`         | `Object`  |         | Information about the service                   |
+| `$record->id`     | `Number`  |         | Service ID                                      |
+| `$record->enable` | `Boolean` |         | *(Optional)* Status of the service              |
+| `$record->title`  | `String`  |         | *(Optional)* Name of the service                |
+| `$record->url`    | `String`  |         | *(Optional)* URL of service                     |
+| `$record->type`   | `String`  |         | *(Optional)* Outbound packet type               |
+| `$record->token`  | `String`  |         | *(Optional)* Token for verification of requests |
+| `$record->events` | `Array`   |         | *(Optional)* List of observed events            |
+| `$record->other`  | `String`  |         | *(Optional)* Additional field                   |
+
+Update the record in the database.
+
+Example:
+```PHP
+require_once($CFG->dirroot . "/local/webhooks/lib.php");
+
+$record = new stdClass();
+$record->id = 1;
+$record->events = array(
+    "\\core\\event\\course_created" => true
+);
+
+$result = local_webhooks_update_record($record);
 var_dump($result); // true or false
 ```
