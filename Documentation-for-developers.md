@@ -48,11 +48,11 @@ $result = local_webhooks_search_services_by_event($eventname, false);
 var_dump($result); // array
 ```
 
-### local_webhooks_get_record( $serviceid ) ⇒ <code>Object</code>
+### local_webhooks_get_record( $serviceid ) ⇒ `Object`
 
-| Param                   | Type                | Default | Description        |
-| ----------------------- | ------------------- | ------- | ------------------ |
-| <code>$serviceid</code> | <code>Number</code> |         | Service identifier |
+| Param        | Type     | Default | Description        |
+| ------------ | -------- | ------- | ------------------ |
+| `$serviceid` | `Number` |         | Service identifier |
 
 Get the record from the database.
 
