@@ -5,7 +5,7 @@
 * [local_webhooks_get_record](#local_webhooks_get_record-serviceid---object)
 * [local_webhooks_get_list_records](#local_webhooks_get_list_records-limitfrom-limitnum---array)
 * [local_webhooks_get_list_events](#local_webhooks_get_list_events---array)
-* local_webhooks_create_record
+* [local_webhooks_create_record](#local_webhooks_create_record-record---boolean)
 * local_webhooks_update_record
 * local_webhooks_delete_record
 * local_webhooks_delete_all_records
@@ -92,4 +92,36 @@ require_once($CFG->dirroot . "/local/webhooks/lib.php");
 
 $result = local_webhooks_get_list_events();
 var_dump($result); // array
+```
+
+### local_webhooks_create_record( $record ) ⇒ `Boolean`
+
+| Param             | Type      | Default | Description                                                                  |
+| ----------------- | --------- | ------- | ---------------------------------------------------------------------------- |
+| `$record`         | `Object`  |         | Information about the service                                                |
+| `$record->enable` | `Boolean` | `FALSE` | *(Optional)* Status of the service                                           |
+| `$record->title`  | `String`  |         | Name of the service                                                          |
+| `$record->url`    | `String`  |         | URL of service                                                               |
+| `$record->type`   | `String`  | `json`  | *(Optional)* Outbound packet type.<br />Alternative: `x-www-form-urlencoded` |
+| `$record->token`  | `String`  |         | *(Optional)* Token for verification of requests                              |
+| `$record->events` | `Array`   |         | *(Optional)* List of observed events                                         |
+| `$record->other`  | `String`  |         | *(Optional)* Additional field                                                |
+
+Create an entry in the database.
+
+Example:
+```PHP
+require_once($CFG->dirroot . "/local/webhooks/lib.php");
+
+$record         = new stdClass();
+$record->title  = "External service";
+$record->url    = "https://example.domain/webhooks";
+$record->events = array(
+    "\\core\\event\\course_created" => true,
+    "\\core\\event\\course_updated" => true,
+    "\\core\\event\\course_deleted" => true
+);
+
+$result = local_webhooks_create_record($record);
+var_dump($result); // true or false
 ```
