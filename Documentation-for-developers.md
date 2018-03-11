@@ -1,4 +1,4 @@
-# List of functions
+## List of functions
 
 * [local_webhooks_change_status](#local_webhooks_change_status-serviceid---boolean)
 * [local_webhooks_search_services_by_event](#local_webhooks_search_services_by_event-eventname-active---array)
@@ -13,7 +13,7 @@
 * local_webhooks_restore_backup
 * local_webhooks_send_request
 
-## local_webhooks_change_status( $serviceid ) ⇒ <code>Boolean</code>
+### local_webhooks_change_status( $serviceid ) ⇒ <code>Boolean</code>
 
 | Param                   | Type                | Default | Description        |
 | ----------------------- | ------------------- | ------- | ------------------ |
@@ -30,7 +30,7 @@ $result = local_webhooks_change_status(serviceid);
 var_dump($result); // true or false
 ```
 
-## local_webhooks_search_services_by_event( $eventname, $active ) ⇒ <code>Array</code>
+### local_webhooks_search_services_by_event( $eventname, $active ) ⇒ <code>Array</code>
 
 | Param                   | Type                 | Default            | Description              |
 | ----------------------- | -------------------- | ------------------ | ------------------------ |
@@ -48,7 +48,7 @@ $result = local_webhooks_search_services_by_event($eventname, false);
 var_dump($result); // array
 ```
 
-## local_webhooks_get_record( $serviceid ) ⇒ <code>Object</code>
+### local_webhooks_get_record( $serviceid ) ⇒ <code>Object</code>
 
 | Param                   | Type                | Default | Description        |
 | ----------------------- | ------------------- | ------- | ------------------ |
