@@ -32,10 +32,10 @@ var_dump($result); // true or false
 
 ### local_webhooks_search_services_by_event( $eventname, $active ) ⇒ `Array`
 
-| Param        | Type      | Default | Description              |
-| ------------ | --------- | ------- | ------------------------ |
-| `$eventname` | `String`  |         | Event name               |
-| `$active`    | `Boolean` | `FALSE` | Filter by service status |
+| Param        | Type      | Default | Description                           |
+| ------------ | --------- | ------- | ------------------------------------- |
+| `$eventname` | `String`  |         | Event name                            |
+| `$active`    | `Boolean` | `FALSE` | *(Optional)* Filter by service status |
 
 Search for services that contain the specified event.
 
