@@ -7,7 +7,7 @@
 * [local_webhooks_get_list_events](#local_webhooks_get_list_events---array)
 * [local_webhooks_create_record](#local_webhooks_create_record-record---boolean)
 * [local_webhooks_update_record](#local_webhooks_update_record-record---boolean)
-* local_webhooks_delete_record
+* [local_webhooks_delete_record](#local_webhooks_delete_record-serviceid---boolean)
 * local_webhooks_delete_all_records
 * local_webhooks_create_backup
 * local_webhooks_restore_backup
@@ -153,5 +153,22 @@ $record->events = array(
 );
 
 $result = local_webhooks_update_record($record);
+var_dump($result); // true or false
+```
+
+### local_webhooks_delete_record( $serviceid ) ⇒ `Boolean`
+
+| Param        | Type     | Default | Description |
+| ------------ | -------- | ------- | ----------- |
+| `$serviceid` | `Number` |         | Service ID  |
+
+Delete the record from the database.
+
+Example:
+```PHP
+require_once($CFG->dirroot . "/local/webhooks/lib.php");
+
+$serviceid = 1;
+$result = local_webhooks_delete_record($serviceid);
 var_dump($result); // true or false
 ```
