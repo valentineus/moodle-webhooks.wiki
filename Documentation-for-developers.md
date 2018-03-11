@@ -67,10 +67,10 @@ var_dump($result); // object
 
 ### local_webhooks_get_list_records( $limitfrom, $limitnum ) ⇒ <code>Array</code>
 
-| Param      | Type                | Default        | Description                 |
-| ---------- | ------------------- | -------------- | --------------------------- |
-| $limitfrom | <code>Number</code> | <code>0</code> | Where to start results from |
-| $limitnum  | <code>Number</code> | <code>0</code> | How many results to return  |
+| Param                   | Type                | Default        | Description                 |
+| ----------------------- | ------------------- | -------------- | --------------------------- |
+| <code>$limitfrom</code> | <code>Number</code> | <code>0</code> | Where to start results from |
+| <code>$limitnum</code>  | <code>Number</code> | <code>0</code> | How many results to return  |
 
 Get all records from the database.
 
