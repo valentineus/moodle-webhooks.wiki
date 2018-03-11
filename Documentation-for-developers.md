@@ -82,7 +82,7 @@ $result = local_webhooks_get_list_records($limitfrom = 0, $limitnum = 0);
 var_dump($result); // array
 ```
 
-### local_webhooks_get_list_events( ) ⇒ <code>Array</code>
+### local_webhooks_get_list_events( ) ⇒ `Array`
 
 Get a list of all system events.
 
