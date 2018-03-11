@@ -50,9 +50,9 @@ var_dump($result); // array
 
 ### local_webhooks_get_record( $serviceid ) ⇒ `Object`
 
-| Param        | Type     | Default | Description        |
-| ------------ | -------- | ------- | ------------------ |
-| `$serviceid` | `Number` |         | Service identifier |
+| Param        | Type     | Default | Description |
+| ------------ | -------- | ------- | ----------- |
+| `$serviceid` | `Number` |         | Service ID  |
 
 Get the record from the database.
 
