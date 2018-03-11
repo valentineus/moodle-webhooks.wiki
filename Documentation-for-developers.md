@@ -15,9 +15,9 @@
 
 ### local_webhooks_change_status( $serviceid ) ⇒ `Boolean`
 
-| Param        | Type     | Default | Description        |
-| ------------ | -------- | ------- | ------------------ |
-| `$serviceid` | `Number` |         | Service identifier |
+| Param        | Type     | Default | Description |
+| ------------ | -------- | ------- | ----------- |
+| `$serviceid` | `Number` |         | Service ID  |
 
 Change the status of the service.
 
