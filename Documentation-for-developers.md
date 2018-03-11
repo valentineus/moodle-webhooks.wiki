@@ -4,7 +4,7 @@
 * [local_webhooks_search_services_by_event](#local_webhooks_search_services_by_event-eventname-active---array)
 * [local_webhooks_get_record](#local_webhooks_get_record-serviceid---object)
 * [local_webhooks_get_list_records](#local_webhooks_get_list_records-limitfrom-limitnum---array)
-* [local_webhooks_get_list_events](#local_webhooks_get_list_events--array)
+* [local_webhooks_get_list_events](#local_webhooks_get_list_events---array)
 * local_webhooks_create_record
 * local_webhooks_update_record
 * local_webhooks_delete_record
@@ -82,11 +82,7 @@ $result = local_webhooks_get_list_records($limitfrom = 0, $limitnum = 0);
 var_dump($result); // array
 ```
 
-### local_webhooks_get_list_events() ⇒ <code>Array</code>
-
-| Param | Type | Default | Description |
-| ----- | ---- | ------- | ----------- |
-|       |      |         |             |
+### local_webhooks_get_list_events( ) ⇒ <code>Array</code>
 
 Get a list of all system events.
 
