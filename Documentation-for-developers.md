@@ -30,12 +30,12 @@ $result = local_webhooks_change_status(serviceid);
 var_dump($result); // true or false
 ```
 
-### local_webhooks_search_services_by_event( $eventname, $active ) ⇒ <code>Array</code>
+### local_webhooks_search_services_by_event( $eventname, $active ) ⇒ `Array`
 
-| Param                   | Type                 | Default            | Description              |
-| ----------------------- | -------------------- | ------------------ | ------------------------ |
-| <code>$eventname</code> | <code>String</code>  |                    | Event name               |
-| <code>$active</code>    | <code>Boolean</code> | <code>false</code> | Filter by service status |
+| Param        | Type      | Default | Description              |
+| ------------ | --------- | ------- | ------------------------ |
+| `$eventname` | `String`  |         | Event name               |
+| `$active`    | `Boolean` | `false` | Filter by service status |
 
 Search for services that contain the specified event.
 
