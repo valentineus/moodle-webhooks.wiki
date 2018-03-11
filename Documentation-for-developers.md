@@ -11,7 +11,7 @@
 * [local_webhooks_delete_all_records](#local_webhooks_delete_all_records---boolean)
 * [local_webhooks_create_backup](#local_webhooks_create_backup---string)
 * [local_webhooks_restore_backup](#local_webhooks_restore_backup-data-deleterecords---null)
-* local_webhooks_send_request
+* [local_webhooks_send_request](#local_webhooks_send_request-event-record---array)
 
 ### local_webhooks_change_status( $serviceid ) ⇒ `Boolean`
 
@@ -219,4 +219,27 @@ require_once($CFG->dirroot . "/local/webhooks/lib.php");
 $backup = local_webhooks_create_backup();
 $result = local_webhooks_restore_backup($backup, true);
 var_dump($result); // NULL
+```
+
+### local_webhooks_send_request( $event, $record ) ⇒ `Array`
+
+| Param     | Type     | Default | Description                   |
+| --------- | -------- | ------- | ----------------------------- |
+| `$event`  | `Array`  |         | Information about the event   |
+| `$record` | `Object` |         | Information about the service |
+
+Send the event remotely to the service.
+More about
+[events](https://docs.moodle.org/dev/Event_2).
+
+Example:
+```PHP
+require_once($CFG->dirroot . "/local/webhooks/lib.php");
+
+// $event - Processed event
+$data   = $event->get_data();
+$record = local_webhooks_get_record(1);
+
+$result = local_webhooks_send_request($data, $record);
+var_dump($result); // array
 ```
