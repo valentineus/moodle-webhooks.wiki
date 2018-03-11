@@ -99,9 +99,9 @@ var_dump($result); // array
 | Param             | Type      | Default | Description                                                                  |
 | ----------------- | --------- | ------- | ---------------------------------------------------------------------------- |
 | `$record`         | `Object`  |         | Information about the service                                                |
-| `$record->enable` | `Boolean` | `FALSE` | *(Optional)* Status of the service                                           |
 | `$record->title`  | `String`  |         | Name of the service                                                          |
 | `$record->url`    | `String`  |         | URL of service                                                               |
+| `$record->enable` | `Boolean` | `FALSE` | *(Optional)* Status of the service                                           |
 | `$record->type`   | `String`  | `json`  | *(Optional)* Outbound packet type.<br />Alternative: `x-www-form-urlencoded` |
 | `$record->token`  | `String`  |         | *(Optional)* Token for verification of requests                              |
 | `$record->events` | `Array`   |         | *(Optional)* List of observed events                                         |
