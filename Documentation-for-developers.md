@@ -12,3 +12,20 @@
 * local_webhooks_create_backup
 * local_webhooks_restore_backup
 * local_webhooks_send_request
+
+### local_webhooks_change_status( $serviceid ) ⇒ <code>Boolean</code>
+
+|          Param          |        Type         | Default |    Description     |
+| ----------------------- | ------------------- | ------- | ------------------ |
+| <code>$serviceid</code> | <code>Number</code> |         | Service identifier |
+
+Change the status of the service.
+
+Example:
+```PHP
+require_once($CFG->dirroot . "/local/webhooks/lib.php");
+
+$serviceid = 1;
+$result = local_webhooks_change_status(serviceid);
+var_dump($result); // true or false
+```
