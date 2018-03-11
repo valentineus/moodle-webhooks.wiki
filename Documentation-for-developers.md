@@ -149,7 +149,7 @@ require_once($CFG->dirroot . "/local/webhooks/lib.php");
 $record = new stdClass();
 $record->id = 1;
 $record->events = array(
-    "\\core\\event\\course_created" => true
+    "\\core\\event\\course_viewed" => true
 );
 
 $result = local_webhooks_update_record($record);
