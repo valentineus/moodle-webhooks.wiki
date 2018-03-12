@@ -3,7 +3,7 @@
 * [local_webhooks_change_status](#local_webhooks_change_status-serviceid---boolean)
 * [local_webhooks_search_services_by_event](#local_webhooks_search_services_by_event-eventname-active---array)
 * [local_webhooks_get_record](#local_webhooks_get_record-serviceid---object)
-* [local_webhooks_get_list_records](#local_webhooks_get_list_records-limitfrom-limitnum---array)
+* [local_webhooks_get_list_records](#local_webhooks_get_list_records-limitfrom-limitnum-conditions-sort---array)
 * [local_webhooks_get_list_events](#local_webhooks_get_list_events---array)
 * [local_webhooks_get_total_count](#local_webhooks_get_total_count---number)
 * [local_webhooks_create_record](#local_webhooks_create_record-record---boolean)
