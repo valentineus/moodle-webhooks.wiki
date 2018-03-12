@@ -66,12 +66,14 @@ $result = local_webhooks_get_record(serviceid);
 var_dump($result); // object
 ```
 
-### local_webhooks_get_list_records( $limitfrom, $limitnum ) ⇒ `Array`
+### local_webhooks_get_list_records( $limitfrom, $limitnum, $conditions, $sort ) ⇒ `Array`
 
-| Param        | Type     | Default | Description                              |
-| ------------ | -------- | ------- | ---------------------------------------- |
-| `$limitfrom` | `Number` | `0`     | *(Optional)* Where to start results from |
-| `$limitnum`  | `Number` | `0`     | *(Optional)* How many results to return  |
+| Param         | Type     | Default | Description                              |
+| ------------- | -------- | ------- | ---------------------------------------- |
+| `$limitfrom`  | `Number` | `0`     | *(Optional)* Where to start results from |
+| `$limitnum`   | `Number` | `0`     | *(Optional)* How many results to return  |
+| `$conditions` | `Array`  | `()`    | *(Optional)* Conditions for sampling     |
+| `$sort`       | `String` | `id`    | *(Optional)* Sort results by column      |
 
 Get all records from the database.
 
@@ -79,7 +81,7 @@ Example:
 ```PHP
 require_once($CFG->dirroot . "/local/webhooks/lib.php");
 
-$result = local_webhooks_get_list_records($limitfrom = 0, $limitnum = 0);
+$result = local_webhooks_get_list_records($limitfrom = 0, $limitnum = 0, $conditions = array(), $sort = "id");
 var_dump($result); // array
 ```
 
